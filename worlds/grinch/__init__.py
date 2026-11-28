@@ -93,8 +93,8 @@ class GrinchWorld(World):
                 self.options.randomize_sleigh_parts.value = slot_data["randomize_sleigh_parts"]
                 self.options.goal.value = slot_data["goal"]
                 self.options.advanced_logic.value = slot_data["advanced_logic"]
-                self.options.randomize_vacuum_tubes = slot_data["randomize_vacuum_tubes"]
-                self.options.language = slot_data["language"]
+                self.options.randomize_vacuum_tubes.value = slot_data["randomize_vacuum_tubes"]
+                self.options.language.value = slot_data["language"]
             else:
                 self.using_ut = False
         else:
