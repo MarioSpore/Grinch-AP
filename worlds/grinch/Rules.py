@@ -568,6 +568,13 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.moves.MAX,
             ],
         ],
+        advanced_location_access = [
+            [
+                grinch_items.level_items.WL_DRILL,
+                grinch_items.moves.PANCAKE,
+                grinch_items.moves.MAX,
+            ],
+        ],
     ),
     "WL - Submarine World - Modifying The Marine Mobile": GrinchLocationInfo(
         location_access=[
