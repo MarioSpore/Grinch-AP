@@ -1332,6 +1332,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
                 grinch_items.gadgets.ROCKET_SPRING,
                 grinch_items.moves.MAX,
+                grinch_items.moves.BAD_BREATH,
             ],
             [
                 grinch_items.gadgets.GRINCH_COPTER,
