@@ -300,6 +300,15 @@ class GrinchWorld(World):
             grinch_items.level_items.WV_WHO_CLOAK: ["Post Office"],
             grinch_items.level_items.WL_SCOUT_CLOTHES: ["Mayor's Villa", "North Shore"],
             grinch_items.level_items.WF_CABLE_CAR_ACCESS_CARD: ["Ski Resort"],
+            grinch_items.level_items.WL_DRILL: ["North Shore"],
+            # grinch_items.level_items.WV_PAINT_BUCKET: ["Whoville"],
+            grinch_items.level_items.WV_SCULPTING_TOOLS: ["City Hall"],
+            grinch_items.level_items.WV_HAMMER: ["Clock Tower"],
+            # grinch_items.level_items.WF_GLUE_BUCKET: ["Who Forest"],
+            grinch_items.level_items.WD_SCISSORS: ["Minefield"],
+            grinch_items.level_items.WL_HOOK: ["Mayor's Villa"],
+            grinch_items.level_items.WL_ROPE: ["Mayor's Villa"],
+
         }
         missionsanity_items: dict[str, list[str]] = {
             grinch_items.level_items.WV_WHO_CLOAK: ["Post Office"],
