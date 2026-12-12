@@ -225,6 +225,26 @@ class GrinchWorld(World):
                     and not self.options.randomize_sleigh_parts):
                 continue
 
+            if ("WV - Collect all Rotten Egg Launcher Blueprints" in location
+                    and "Post Office" in self.options.exclude_environments):
+                continue
+
+            if ("WV - Collect all Binoculars Blueprints" in location
+                    and "City Hall" in self.options.exclude_environments):
+                continue
+
+            if ("WL - Collect all Marine Mobile Blueprints" in location
+                    and "North Shore" in self.options.exclude_environments):
+                continue
+
+            if ("WD - Collect all Octopus Climbing Device Blueprints" in location
+                    and "Minefield" in self.options.exclude_environments):
+                continue
+
+            if ("MC - Collect all Grinch Copter Blueprints" in location
+                    and ["City Hall", "Clock Tower", "Civic Center", "Ski Resort", "Power Plant", "Generator Building", "Submarine World", "Mayor's Villa"] in self.options.exclude_environments):
+                continue
+
             if "English" in data.location_group and self.options.language != self.options.language.option_english:
                 continue
             if "French" in data.location_group and self.options.language != self.options.language.option_french:
