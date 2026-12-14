@@ -242,7 +242,9 @@ class GrinchWorld(World):
                 continue
 
             if ("MC - Collect all Grinch Copter Blueprints" in location
-                    and self.options.exclude_environments in ["City Hall", "Clock Tower", "Civic Center", "Ski Resort", "Power Plant", "Generator Building", "Submarine World", "Mayor's Villa"]):
+                    and any(env in self.options.exclude_environments for env in [
+                        "City Hall", "Clock Tower", "Civic Center", "Ski Resort", "Power Plant", "Generator Building", "Submarine World", "Mayor's Villa"
+                    ])):
                 continue
 
             if "English" in data.location_group and self.options.language != self.options.language.option_english:
