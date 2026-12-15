@@ -1118,9 +1118,9 @@ class GrinchClient(BizHawkClient):
         in_cutscene: int = int.from_bytes((await bizhawk.read(ctx.bizhawk_ctx,
                 [(0x01009E, 1, "MainRAM")]))[0], "little")
 
-        # print("actively checking deaths")
+        # print(f"actively checking deaths", + death_cutscene)
 
-        if death_cutscene == 2 and not self.is_grinch_dead and in_cutscene:
+        if death_cutscene == 2 and not self.is_grinch_dead:
             # print("grinch died1")
             self.is_grinch_dead = True
             await ctx.send_death(ctx.player_names[ctx.slot] + " could not fight off the Christmas cheer...")
@@ -1147,7 +1147,6 @@ class GrinchClient(BizHawkClient):
 
         if death_cutscene == 0 and not self.loading_state:
             return
-        # print(death_cutscene)
 
         if await self.paused_state(ctx): # or await self.loading_state(ctx):
             # print("in a paused state")
@@ -1204,7 +1203,7 @@ class GrinchClient(BizHawkClient):
         in_cutscene: int = int.from_bytes((await bizhawk.read(ctx.bizhawk_ctx,
                 [(0x01009E, 1, "MainRAM")]))[0], "little")
         # This function returns true if the player currently has the loading goo or is in a cutscene
-        return loading_goo == 0 or in_cutscene > 0
+        return loading_goo == 0 #or in_cutscene > 0
 
 
     async def paused_state(self, ctx: "BizHawkClientContext"):
