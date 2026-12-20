@@ -819,6 +819,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
@@ -838,6 +839,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
@@ -857,6 +859,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
@@ -876,6 +879,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
@@ -895,6 +899,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
@@ -4222,6 +4227,7 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
         advanced_location_access=[
             [
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.moves.BAD_BREATH,
             ],
         ],
     ),
