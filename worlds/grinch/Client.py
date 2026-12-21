@@ -1120,7 +1120,9 @@ class GrinchClient(BizHawkClient):
 
         # print(f"actively checking deaths", + death_cutscene)
 
-        if death_cutscene == 2 and not self.is_grinch_dead:
+        # in_cutscene needed for potential missable checks while in a cutscene and you get sent a death
+        # Submarine World does not trigger cutscene on death, which is given special exceptions
+        if death_cutscene == 2 and not self.is_grinch_dead and (in_cutscene or reg_name == "Submarine World"):
             # print("grinch died1")
             self.is_grinch_dead = True
             await ctx.send_death(ctx.player_names[ctx.slot] + " could not fight off the Christmas cheer...")
