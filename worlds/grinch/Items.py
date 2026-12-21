@@ -137,6 +137,7 @@ class grinch_categories:
     VACUUM_TUBES: str = "Vacuum Tubes"
     SUPADOW_MINIGAMES: str = "Supadow Door Unlocks"
     HEART: str = "Heart"
+    SLEIGH_PARTS: str = "Sleigh Parts"
 
 def get_region_health(region_name: str):
     from .Regions import ALL_REGIONS_INFO
@@ -456,6 +457,7 @@ SLEIGH_TABLE: dict[str, GrinchItemData] = {
             grinch_categories.SLEIGH_ROOM,
             grinch_categories.REQUIRED_ITEM,
             grinch_categories.PROGRESSION_IC,
+            grinch_categories.SLEIGH_PARTS,
         ],
         411,
         IC.progression_skip_balancing,
@@ -466,6 +468,7 @@ SLEIGH_TABLE: dict[str, GrinchItemData] = {
         [
             grinch_categories.SLEIGH_ROOM,
             grinch_categories.FILLER,
+            grinch_categories.SLEIGH_PARTS,
         ],
         412,
         IC.filler,
@@ -477,6 +480,7 @@ SLEIGH_TABLE: dict[str, GrinchItemData] = {
             grinch_categories.SLEIGH_ROOM,
             grinch_categories.REQUIRED_ITEM,
             grinch_categories.PROGRESSION_IC,
+            grinch_categories.SLEIGH_PARTS,
         ],
         413,
         IC.progression_skip_balancing,
@@ -488,6 +492,7 @@ SLEIGH_TABLE: dict[str, GrinchItemData] = {
             grinch_categories.SLEIGH_ROOM,
             grinch_categories.REQUIRED_ITEM,
             grinch_categories.PROGRESSION_IC,
+            grinch_categories.SLEIGH_PARTS,
         ],
         414,
         IC.progression_skip_balancing,
@@ -499,6 +504,7 @@ SLEIGH_TABLE: dict[str, GrinchItemData] = {
             grinch_categories.SLEIGH_ROOM,
             grinch_categories.REQUIRED_ITEM,
             grinch_categories.PROGRESSION_IC,
+            grinch_categories.SLEIGH_PARTS,
         ],
         415,
         IC.progression_skip_balancing,
