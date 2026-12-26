@@ -276,6 +276,12 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.moves.BAD_BREATH,
             ],
         ],
+        advanced_location_access=[
+            [
+                grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.gadgets.GRINCH_COPTER,
+            ],
+        ],
     ),
     "WF - Ski Resort - Sliming The Mayor's Skis": GrinchLocationInfo(
         location_access=[
@@ -2494,6 +2500,10 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.moves.PANCAKE,
                 grinch_items.moves.BAD_BREATH,
             ],
+            [
+                grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.gadgets.GRINCH_COPTER,
+            ],
         ],
     ),
     "WF - Putting Beehives In Cabins - 2nd closest to vacuum tube": GrinchLocationInfo(
@@ -2604,6 +2614,12 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.moves.BAD_BREATH,
             ],
         ],
+        advanced_location_access=[
+            [
+                grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.gadgets.GRINCH_COPTER,
+            ],
+        ],
     ),
     "WF - Putting Beehives In Cabins - Green house left side of Cable car": GrinchLocationInfo(
         location_access=[
@@ -2616,6 +2632,12 @@ ALL_LOCATIONS_INFO: dict[str, GrinchLocationInfo] = {
                 grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
                 grinch_items.gadgets.ROCKET_SPRING,
                 grinch_items.moves.BAD_BREATH,
+            ],
+        ],
+        advanced_location_access=[
+        [
+                grinch_items.gadgets.ROTTEN_EGG_LAUNCHER,
+                grinch_items.gadgets.GRINCH_COPTER,
             ],
         ],
     ),
