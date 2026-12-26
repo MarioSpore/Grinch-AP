@@ -439,7 +439,7 @@ class RandomizeSleighParts(DefaultOnToggle):
 class TeleportMultibind(Toggle):
     """
     Enables functionality to directly teleport back to Mount Crumpit on command.
-    To teleport, you must be in the notebook and hold start followed by L1 + R1
+    To teleport, you press and hold start, L1, + R1 while in the notebook pause screen.
     """
     display_name = "Teleport Multibind"
 
